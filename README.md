@@ -23,7 +23,7 @@ I help <b>OEM machine builders, system integrators and robotics companies</b> de
 <h2 align="left">🏭 How I work</h2>
 
 <p align="left">
-I work through <b><a href="https://orbitercode.com">OrbiterCode International Consulting LLC</a></b> on fully remote contracts for machine builders, integrators and robotics companies in the DACH region and across Europe.<br>
+I work through <b><a href="https://orbitercode.com">OrbiterCode</a></b> with machine builders, integrators and robotics companies worldwide: fully remote, with on site presence for key project phases such as commissioning, FAT/SAT and start up.<br>
 Projects delivered for global manufacturers and Tier 1 suppliers, where reliability, cycle time and uptime are non negotiable.
 </p>
 
@@ -108,7 +108,7 @@ Projects delivered for global manufacturers and Tier 1 suppliers, where reliabil
 <h2 align="left">📫 Let's connect</h2>
 
 <p align="left">
-Open to remote TwinCAT, motion control, robotics and embedded engagements. The fastest way to reach me is LinkedIn or <a href="https://orbitercode.com">orbitercode.com</a>.
+Open to TwinCAT, motion control, robotics and embedded engagements worldwide: remote first, on site when the project needs it. The fastest way to reach me is LinkedIn or <a href="https://orbitercode.com">orbitercode.com</a>.
 </p>
 
 <div align="left">
