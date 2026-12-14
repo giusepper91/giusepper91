@@ -1,152 +1,114 @@
-<h1 align="left">👋 Hi, I’m Giuseppe Randazzo</h1>
+<h1 align="left">👋 Hi, I'm Giuseppe Randazzo</h1>
 
-###
-
-<h3 align="left">
-I specialize in bridging the gap between cutting-edge technology and real-world applications, helping both individuals and companies thrive in Robotics, Industrial Automation, and Quantitative Trading.
-</h3>
-
----
-
-<h2 align="left">🤖 Industrial Automation & Robotics</h2>
+<h3 align="left">Senior Beckhoff TwinCAT 3 &amp; Industrial Robotics Consultant · Remote from Portugal (CET compatible)</h3>
 
 <p align="left">
-I’m a robotics and automation expert with over 10 years of experience across aerospace, automotive, space, railway, and manufacturing.
-</p>
-
-<p align="left">
-🔹 <b>Founder of RoboAccelerator®</b> – A high-impact coaching program that empowers professionals to transition into Robotics & Industrial Automation in just 90 days, even without prior experience.<br>
-🔹 <b>OrbiterCode International Consulting LLC</b> – My consulting firm delivering mission-critical solutions in robotics, PLCs, embedded systems, and AI-driven industrial automation for global companies.
-</p>
-
-<h4 align="left">How I help individuals</h4>
-
-<p align="left">
-✔ Hands-on robotics & PLC training, designed to be practical and results-driven.<br>
-✔ Guidance from top industry professionals (ex-Tesla, Boeing, Ferrari).<br>
-✔ A job-ready portfolio to land your first role in automation.
-</p>
-
-<h4 align="left">How I help companies</h4>
-
-<p align="left">
-✔ Smart automation solutions to increase efficiency and reduce downtime.<br>
-✔ Robust industrial software architectures for scalability and reliability.<br>
-✔ AI-driven automation to stay ahead of competitors.
+I help <b>OEM machine builders and system integrators</b> design, build and commission reliable machine software.<br>
+10+ years hands on with <b>Beckhoff TwinCAT 3, CODESYS, EtherCAT and industrial robots</b> across automotive, aerospace, space, railway and manufacturing.
 </p>
 
 ---
 
-<h2 align="left">📊 Quant Research & Development</h2>
+<h2 align="left">🛠️ What I do</h2>
+
+<ul align="left">
+<li><b>PLC software architecture</b>: object oriented IEC 61131-3 (Structured Text), reusable libraries, state machines, machine modes and alarm handling.</li>
+<li><b>Motion control</b>: TwinCAT NC PTP, multi axis coordination, cams and gearing, EtherCAT drive commissioning.</li>
+<li><b>Connectivity</b>: OPC UA, ADS, MQTT, integration with MES/SCADA and custom C++, C# and Python applications.</li>
+<li><b>Robotics</b>: offline programming and cell integration with FANUC, KUKA, ABB and Universal Robots.</li>
+<li><b>Remote delivery</b>: refactoring of legacy PLC projects, code reviews, virtual commissioning and support to on site teams.</li>
+</ul>
+
+<h2 align="left">🏭 How I work</h2>
 
 <p align="left">
-Beyond robotics, I apply my engineering mindset to the world of finance and trading systems.<br>
-My work focuses on <b>quantitative research, algorithmic trading, and high-performance software engineering</b>.
+I work through <b><a href="https://orbitercode.com">OrbiterCode International Consulting LLC</a></b> on fully remote contracts for machine builders and integrators in the DACH region and across Europe.<br>
+Projects delivered for global manufacturers and Tier 1 suppliers, where reliability, cycle time and uptime are non negotiable.
+</p>
+
+<h2 align="left">⚙️ Tech stack</h2>
+
+<p align="left">
+<img src="https://img.shields.io/badge/Beckhoff%20TwinCAT%203-C8102E?style=for-the-badge" alt="Beckhoff TwinCAT 3" />
+<img src="https://img.shields.io/badge/CODESYS%203.5-B5121B?style=for-the-badge" alt="CODESYS 3.5" />
+<img src="https://img.shields.io/badge/EtherCAT-0B5394?style=for-the-badge" alt="EtherCAT" />
+<img src="https://img.shields.io/badge/OPC%20UA-1F6FB2?style=for-the-badge" alt="OPC UA" />
+<img src="https://img.shields.io/badge/IEC%2061131--3%20ST-444444?style=for-the-badge" alt="IEC 61131-3 ST" />
+<img src="https://img.shields.io/badge/TwinCAT%20NC%20Motion-6E1E1E?style=for-the-badge" alt="TwinCAT NC Motion" />
 </p>
 
 <p align="left">
-🔹 Development of systematic trading strategies in futures & options.<br>
-🔹 Research on gamma exposure, seasonality, and reinforcement learning models.<br>
-🔹 Advanced work in C++ low-latency trading, MultiCharts .NET (C#), and PineScript.
+<img src="https://img.shields.io/badge/FANUC-A88B00?style=for-the-badge" alt="FANUC" />
+<img src="https://img.shields.io/badge/KUKA-E85D00?style=for-the-badge" alt="KUKA" />
+<img src="https://img.shields.io/badge/ABB-D40011?style=for-the-badge" alt="ABB" />
+<img src="https://img.shields.io/badge/Universal%20Robots-005B96?style=for-the-badge" alt="Universal Robots" />
 </p>
 
-<h4 align="left">My focus areas</h4>
+<div align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++" />
+<img width="5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="36" alt="C#" />
+<img width="5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="36" alt="C" />
+<img width="5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" />
+<img width="5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/qt/qt-original.svg" height="36" alt="Qt" />
+<img width="5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="36" alt="Visual Studio" />
+<img width="5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="36" alt="MATLAB" />
+<img width="5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" />
+<img width="5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36" alt="Linux" />
+</div>
+
+---
+
+<h2 align="left">📚 Other activities</h2>
 
 <p align="left">
-✔ Building robust trading bots and algorithmic strategies.<br>
-✔ Applying machine learning and AI to financial data.<br>
-✔ Creating tools for risk management and portfolio optimization.
-</p>
-
-<h2 align="left">📂 Quant Portfolio Projects</h2>
-
-<p align="left">
-The following projects are part of my quantitative finance portfolio.<br>
-The repositories are <b>private</b> to protect intellectual property, but I provide access to recruiters or hiring managers upon request.
+🔹 <b><a href="https://roboaccelerator.com">RoboAccelerator®</a></b>: a 90 day program that helps engineers move into robotics and industrial automation.<br>
+🔹 <b>Quant R&amp;D</b>: systematic futures and options research in C++, C# and Python (options exposure analytics, machine learning and reinforcement learning models). Repositories are private; access available on request.
 </p>
 
 <table>
-  <tr>
-    <th align="left">Project</th>
-    <th align="left">Description</th>
-    <th align="left">Access</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/giusepper91/rl-trading-agents.git">RL Trading Agent</a></td>
-    <td>RL agents with event-driven backtesting and realistic costs</td>
-    <td>🔒 Private (access on request)</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/giusepper91/multicharts_signals.git">Multicharts C# Signals</a></td>
-    <td>GRLines, LR, BeBAO </td>
-    <td>🔒 Private (access on request)</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/giusepper91/multicharts_indicators.git">Multicharts C# Indicators</a></td>
-    <td>GRLines, PullBack on ST</td>
-    <td>🔒 Private (access on request)</td>
-  </tr>
+<tr>
+<th align="left">Project</th>
+<th align="left">Description</th>
+<th align="left">Access</th>
+</tr>
+<tr>
+<td><a href="https://github.com/giusepper91/rl-trading-agents.git">RL Trading Agent</a></td>
+<td>RL agents with event driven backtesting and realistic costs</td>
+<td>🔒 Private (on request)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/giusepper91/multicharts_signals.git">MultiCharts C# Signals</a></td>
+<td>GRLines, LR, BeBAO</td>
+<td>🔒 Private (on request)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/giusepper91/multicharts_indicators.git">MultiCharts C# Indicators</a></td>
+<td>GRLines, PullBack on ST</td>
+<td>🔒 Private (on request)</td>
+</tr>
 </table>
 
 ---
 
-<h2 align="left">🌍 Why work with me?</h2>
+<h2 align="left">📫 Let's connect</h2>
 
 <p align="left">
-Whether it’s automating a factory or designing a trading algorithm, my strength lies in:
+Open to remote TwinCAT, motion control and robotics engagements. The fastest way to reach me is LinkedIn or <a href="https://orbitercode.com">orbitercode.com</a>.
 </p>
 
-<ul align="left">
-  <li>Mastery from low-level embedded code to high-level AI architectures.</li>
-  <li>Experience across industries where reliability, precision, and speed are non-negotiable.</li>
-  <li>A proven track record of helping individuals grow and businesses innovate profitably.</li>
-</ul>
-
----
-
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg" height="40" alt="embeddedc logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="gitlab logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/labview/labview-original.svg" height="40" alt="labview logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40" alt="matlab logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/qt/qt-original.svg" height="40" alt="qt logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
-  <img width="5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+<a href="https://www.linkedin.com/in/giusepperandazzo91" target="_blank">
+<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
+</a>
+<a href="https://www.youtube.com/@giusepperandazzo91" target="_blank">
+<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo" />
+</a>
 </div>
-
-###
-
-<h2 align="left">LET'S CONNECT!</h2>
-
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/giusepperandazzo91" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.youtube.com/@giusepperandazzo91" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-  </a>
-</div>
-
-###
