@@ -1,10 +1,10 @@
 <h1 align="left">👋 Hi, I'm Giuseppe Randazzo</h1>
 
-<h3 align="left">Senior Beckhoff TwinCAT 3 &amp; Industrial Robotics Consultant · Remote from Portugal (CET compatible)</h3>
+<h3 align="left">Senior Beckhoff TwinCAT 3, Robotics &amp; Embedded Systems Consultant · Remote from Portugal (CET compatible)</h3>
 
 <p align="left">
-I help <b>OEM machine builders and system integrators</b> design, build and commission reliable machine software.<br>
-10+ years hands on with <b>Beckhoff TwinCAT 3, CODESYS, EtherCAT and industrial robots</b> across automotive, aerospace, space, railway and manufacturing.
+I help <b>OEM machine builders, system integrators and robotics companies</b> design, build and commission reliable machine and robot software.<br>
+10+ years hands on with <b>Beckhoff TwinCAT 3, CODESYS, EtherCAT, embedded systems and robotics</b> across automotive, aerospace, space, railway and manufacturing.
 </p>
 
 ---
@@ -14,21 +14,22 @@ I help <b>OEM machine builders and system integrators</b> design, build and comm
 <ul align="left">
 <li><b>PLC software architecture</b>: object oriented IEC 61131-3 (Structured Text), reusable libraries, state machines, machine modes and alarm handling.</li>
 <li><b>Motion control</b>: TwinCAT NC PTP, multi axis coordination, cams and gearing, EtherCAT drive commissioning.</li>
+<li><b>Robotics</b>: software and integration for robotic systems of every kind, from industrial arms and cells to mobile robots, drones and humanoid robots.</li>
+<li><b>Embedded systems</b>: Embedded Linux, custom Yocto images, FreeRTOS firmware and real time control on embedded targets.</li>
 <li><b>Connectivity</b>: OPC UA, ADS, MQTT, integration with MES/SCADA and custom C++, C# and Python applications.</li>
-<li><b>Robotics</b>: offline programming and cell integration with FANUC, KUKA, ABB and Universal Robots.</li>
-<li><b>Remote delivery</b>: refactoring of legacy PLC projects, code reviews, virtual commissioning and support to on site teams.</li>
+<li><b>Remote delivery</b>: refactoring of legacy projects, code reviews, virtual commissioning and support to on site teams.</li>
 </ul>
 
 <h2 align="left">🏭 How I work</h2>
 
 <p align="left">
-I work through <b><a href="https://orbitercode.com">OrbiterCode International Consulting LLC</a></b> on fully remote contracts for machine builders and integrators in the DACH region and across Europe.<br>
+I work through <b><a href="https://orbitercode.com">OrbiterCode International Consulting LLC</a></b> on fully remote contracts for machine builders, integrators and robotics companies in the DACH region and across Europe.<br>
 Projects delivered for global manufacturers and Tier 1 suppliers, where reliability, cycle time and uptime are non negotiable.
 </p>
 
 <h2 align="left">⚙️ Tech stack</h2>
 
-<p align="left">
+<p align="left"><b>Industrial automation</b><br>
 <img src="https://img.shields.io/badge/Beckhoff%20TwinCAT%203-C8102E?style=for-the-badge" alt="Beckhoff TwinCAT 3" />
 <img src="https://img.shields.io/badge/CODESYS%203.5-B5121B?style=for-the-badge" alt="CODESYS 3.5" />
 <img src="https://img.shields.io/badge/EtherCAT-0B5394?style=for-the-badge" alt="EtherCAT" />
@@ -37,11 +38,17 @@ Projects delivered for global manufacturers and Tier 1 suppliers, where reliabil
 <img src="https://img.shields.io/badge/TwinCAT%20NC%20Motion-6E1E1E?style=for-the-badge" alt="TwinCAT NC Motion" />
 </p>
 
-<p align="left">
-<img src="https://img.shields.io/badge/FANUC-A88B00?style=for-the-badge" alt="FANUC" />
-<img src="https://img.shields.io/badge/KUKA-E85D00?style=for-the-badge" alt="KUKA" />
-<img src="https://img.shields.io/badge/ABB-D40011?style=for-the-badge" alt="ABB" />
-<img src="https://img.shields.io/badge/Universal%20Robots-005B96?style=for-the-badge" alt="Universal Robots" />
+<p align="left"><b>Embedded</b><br>
+<img src="https://img.shields.io/badge/Embedded%20Linux-333333?style=for-the-badge&logo=linux&logoColor=white" alt="Embedded Linux" />
+<img src="https://img.shields.io/badge/Yocto%20Project-0A5C99?style=for-the-badge&logo=yoctoproject&logoColor=white" alt="Yocto Project" />
+<img src="https://img.shields.io/badge/FreeRTOS-2E7D32?style=for-the-badge&logo=freertos&logoColor=white" alt="FreeRTOS" />
+</p>
+
+<p align="left"><b>Robotics</b><br>
+<img src="https://img.shields.io/badge/Industrial%20Robots-E85D00?style=for-the-badge" alt="Industrial Robots" />
+<img src="https://img.shields.io/badge/Mobile%20Robots-6A1B9A?style=for-the-badge" alt="Mobile Robots" />
+<img src="https://img.shields.io/badge/Drones-00838F?style=for-the-badge" alt="Drones" />
+<img src="https://img.shields.io/badge/Humanoid%20Robots-37474F?style=for-the-badge" alt="Humanoid Robots" />
 </p>
 
 <div align="left">
@@ -101,7 +108,7 @@ Projects delivered for global manufacturers and Tier 1 suppliers, where reliabil
 <h2 align="left">📫 Let's connect</h2>
 
 <p align="left">
-Open to remote TwinCAT, motion control and robotics engagements. The fastest way to reach me is LinkedIn or <a href="https://orbitercode.com">orbitercode.com</a>.
+Open to remote TwinCAT, motion control, robotics and embedded engagements. The fastest way to reach me is LinkedIn or <a href="https://orbitercode.com">orbitercode.com</a>.
 </p>
 
 <div align="left">
