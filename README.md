@@ -8,7 +8,7 @@ I help <b>OEM machine builders, system integrators and robotics companies</b> de
 </p>
 
 <p align="left">
-  <img src="./robot-animated.gif" width="600" alt="Quadruped robot, PLC modules and embedded board" />
+  <img src="./robot-animated-hd.webp" width="700" alt="Quadruped robot, PLC modules and embedded board" />
 </p>
 
 ---
