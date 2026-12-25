@@ -77,31 +77,8 @@ Projects delivered for global manufacturers and Tier 1 suppliers, where reliabil
 
 <p align="left">
 🔹 <b><a href="https://roboaccelerator.com">RoboAccelerator®</a></b>: a 90 day program that helps engineers move into robotics and industrial automation.<br>
-🔹 <b>Quant R&amp;D</b>: systematic futures and options research in C++, C# and Python (options exposure analytics, machine learning and reinforcement learning models). Repositories are private; access available on request.
+<sub>Side research: systematic futures and options in C++, C# and Python (private repos, access on request).</sub>
 </p>
-
-<table>
-<tr>
-<th align="left">Project</th>
-<th align="left">Description</th>
-<th align="left">Access</th>
-</tr>
-<tr>
-<td><a href="https://github.com/giusepper91/rl-trading-agents.git">RL Trading Agent</a></td>
-<td>RL agents with event driven backtesting and realistic costs</td>
-<td>🔒 Private (on request)</td>
-</tr>
-<tr>
-<td><a href="https://github.com/giusepper91/multicharts_signals.git">MultiCharts C# Signals</a></td>
-<td>GRLines, LR, BeBAO</td>
-<td>🔒 Private (on request)</td>
-</tr>
-<tr>
-<td><a href="https://github.com/giusepper91/multicharts_indicators.git">MultiCharts C# Indicators</a></td>
-<td>GRLines, PullBack on ST</td>
-<td>🔒 Private (on request)</td>
-</tr>
-</table>
 
 ---
 
