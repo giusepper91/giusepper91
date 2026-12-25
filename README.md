@@ -7,6 +7,10 @@ I help <b>OEM machine builders, system integrators and robotics companies</b> de
 10+ years hands on with <b>Beckhoff TwinCAT 3, CODESYS, EtherCAT, embedded systems and robotics</b> across automotive, aerospace, space, railway and manufacturing.
 </p>
 
+<p align="left">
+  <img src="./robot-animated.gif" width="600" alt="Quadruped robot, PLC modules and embedded board" />
+</p>
+
 ---
 
 <h2 align="left">🛠️ What I do</h2>
